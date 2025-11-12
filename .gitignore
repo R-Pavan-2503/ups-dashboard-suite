@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+node_modules/
+/backend/bin/
+/backend/obj/
+/frontend/dist/
+.env
+.env.local
+*.user
